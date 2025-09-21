@@ -1,0 +1,32 @@
+[18-Sep-2025 01:51:11 Asia/Dhaka] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Database\Eloquent\Model::offsetExists($offset) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php:3450
+Stack trace:
+#0 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(36): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/composer/ClassLoader.php(440): include('/home/futureitl...')
+#2 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/composer/ClassLoader.php(322): Composer\Autoload\includeFile()
+#3 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php(34): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(554): Illuminate\Database\DatabaseServiceProvider->register()
+#5 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/ProviderRepository.php(74): Illuminate\Foundation\Application->register()
+#6 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(530): Illuminate\Foundation\ProviderRepository->load()
+#7 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(17): Illuminate\Foundation\Application->registerConfiguredProviders()
+#8 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(203): Illuminate\Foundation\Bootstrap\RegisterProviders->bootstrap()
+#9 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(232): Illuminate\Foundation\Application->bootstrapWith()
+#10 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(127): Illuminate\Foundation\Http\Kernel->bootstrap()
+#11 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(99): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#12 /home/futureitlimitedn/epaper.futureitlimited.net/index.php(53): Illuminate\Foundation\Http\Kernel->handle()
+#13 {main} in /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php on line 36
+[18-Sep-2025 01:51:24 Asia/Dhaka] PHP Fatal error:  During inheritance of ArrayAccess: Uncaught ErrorException: Return type of Illuminate\Database\Eloquent\Model::offsetExists($offset) should either be compatible with ArrayAccess::offsetExists(mixed $offset): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice in /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php:3450
+Stack trace:
+#0 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php(36): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/composer/ClassLoader.php(440): include('/home/futureitl...')
+#2 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/composer/ClassLoader.php(322): Composer\Autoload\includeFile()
+#3 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php(34): Composer\Autoload\ClassLoader->loadClass()
+#4 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(554): Illuminate\Database\DatabaseServiceProvider->register()
+#5 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/ProviderRepository.php(74): Illuminate\Foundation\Application->register()
+#6 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(530): Illuminate\Foundation\ProviderRepository->load()
+#7 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(17): Illuminate\Foundation\Application->registerConfiguredProviders()
+#8 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(203): Illuminate\Foundation\Bootstrap\RegisterProviders->bootstrap()
+#9 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(232): Illuminate\Foundation\Application->bootstrapWith()
+#10 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(127): Illuminate\Foundation\Http\Kernel->bootstrap()
+#11 /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(99): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#12 /home/futureitlimitedn/epaper.futureitlimited.net/index.php(53): Illuminate\Foundation\Http\Kernel->handle()
+#13 {main} in /home/futureitlimitedn/epaper.futureitlimited.net/project/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php on line 36
